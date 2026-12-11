@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mirror on the wall</string>
+
+    <string name="welcome_title">Mirror, mirror</string>
+    <string name="welcome_body">A voice-activated mirror that scores your look and compares you with the reigning #1 in your pool.</string>
+    <string name="welcome_note">Scoring uses AI. AI can make mistakes.</string>
+    <string name="start">Start</string>
+
+    <string name="age_title">Are you 13 or older?</string>
+    <string name="age_body">Mirror is for users aged 13 and over. We ask this once and store only your confirmation.</string>
+    <string name="age_confirm">I confirm that I am 13 or older</string>
+
+    <string name="notice_title">Before you look</string>
+    <string name="notice_ai_title">AI does the scoring</string>
+    <string name="notice_ai_body">Scores come from on-device AI models. They are estimates, not facts.</string>
+    <string name="notice_mistakes_title">AI can make mistakes</string>
+    <string name="notice_mistakes_body">Light, angle, and expression change the result. A low score is not a verdict on you.</string>
+    <string name="notice_public_title">The public board is required</string>
+    <string name="notice_public_body">Scoring and ranking need the public board. Your score and face embedding join your biology pool. Your handle and avatar are optional.</string>
+    <string name="notice_accept">I understand and agree</string>
+
+    <string name="pool_title">Choose your pool</string>
+    <string name="pool_body">Ranking and #1 comparisons stay inside one pool. You can change this later in your profile.</string>
+    <string name="pool_male">Male</string>
+    <string name="pool_male_body">Compare with the #1 male user.</string>
+    <string name="pool_female">Female</string>
+    <string name="pool_female_body">Compare with the #1 female user.</string>
+
+    <string name="ready_title">The mirror is ready</string>
+    <string name="ready_body">Next, Mirror downloads five small AI models. Keep the app open for the first download.</string>
+    <string name="enter_mirror">Enter Mirror</string>
+
+    <string name="back">Back</string>
+    <string name="continue_label">Continue</string>
+    <string name="saving">Saving…</string>
+
+    <string name="models_title">Preparing the mirror</string>
+    <string name="models_body">Mirror needs five on-device models. They stay on your phone. No photo leaves the device.</string>
+    <string name="models_total">Total download: %1$s</string>
+    <string name="models_download">Download models</string>
+    <string name="models_retry">Retry download</string>
+    <string name="models_checking">Checking installed models…</string>
+    <string name="models_ready">All models are ready.</string>
+    <string name="models_installed">Installed</string>
+    <string name="models_missing">Not installed</string>
+    <string name="models_queued">Queued</string>
+    <string name="models_downloading">Downloading %1$s</string>
+    <string name="models_downloading_short">Downloading</string>
+    <string name="models_error">Download failed: %1$s</string>
+    <string name="models_background">Download in the background</string>
+    <string name="models_license">License: %1$s</string>
+
+    <string name="tab_mirror">Mirror</string>
+    <string name="mirror">Mirror</string>
+    <string name="mirror_instruction">Say: mirror mirror on the wall</string>
+    <string name="tab_throne">Throne</string>
+    <string name="tab_circle">Circle</string>
+
+    <string name="mirror_placeholder_title">The live mirror</string>
+    <string name="mirror_placeholder_body">Camera, framing ring, and voice activation come next. The models and theme are ready.</string>
+    <string name="throne_placeholder_title">The Throne</string>
+    <string name="throne_placeholder_body">The #1 user, top contenders, and your rank will appear here.</string>
+    <string name="circle_placeholder_title">Your Circle</string>
+    <string name="circle_placeholder_body">Friends, rivals, and head-to-head challenges will appear here.</string>
+</resources>

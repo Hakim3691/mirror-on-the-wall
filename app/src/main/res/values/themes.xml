@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Mirror" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/mirror_canvas</item>
+        <item name="android:statusBarColor">@color/mirror_canvas</item>
+        <item name="android:navigationBarColor">@color/mirror_canvas</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">@color/throne_gold</item>
+    </style>
+</resources>
